@@ -242,4 +242,4 @@ codzienny telefon autora. Otwarty na rozmowy o systems programming,
 embedded Linux, ADHD-friendly UX, i o tym czy świętość daje się
 skompilować w C11.
 
-Kontakt: **mielko@onet.pl** · GitHub: [@kaszanisko](https://github.com/kaszanisko)
+Kontakt: **mielko@onet.pl** · GitHub: [@arturmielko](https://github.com/arturmielko)
