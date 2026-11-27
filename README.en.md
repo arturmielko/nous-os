@@ -243,4 +243,4 @@ daily phone. Open to conversations on systems programming, embedded
 Linux, ADHD-friendly UX, and whether saintliness can be compiled
 in C11.
 
-Contact: **mielko@onet.pl** · GitHub: [@kaszanisko](https://github.com/kaszanisko)
+Contact: **mielko@onet.pl** · GitHub: [@arturmielko](https://github.com/arturmielko)
